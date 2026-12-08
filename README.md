@@ -1,12 +1,26 @@
 # Auralith Stack
 
+[![npm: create-auralith-app](https://img.shields.io/npm/v/create-auralith-app?label=create-auralith-app&color=0f172a&labelColor=1e293b)](https://www.npmjs.com/package/create-auralith-app)
+[![npm: auralith-ui](https://img.shields.io/npm/v/auralith-ui?label=auralith-ui&color=0f172a&labelColor=1e293b)](https://www.npmjs.com/package/auralith-ui)
+
+Scaffold a polished React + TypeScript + Vite project in one command, with [Auralith UI](https://github.com/danilodg/auralith-ui) already wired in.
+
 Auralith Stack is a practical app stack for shipping polished React projects quickly.
 
-- CLI scaffolding: `create-auralith-app`
+- CLI scaffolding: `create-auralith-app` ([npm](https://www.npmjs.com/package/create-auralith-app))
 - Curated templates (`landing`, `dashboard`)
 - Consistent folder conventions
-- Auralith UI integrated by default
+- Auralith UI integrated by default ([live component docs](https://danilodg.github.io/auralith-ui/?lang=pt))
 - Deploy recipes for GitHub Pages and Vercel
+
+## Stack used by the templates
+
+- React 19 + TypeScript
+- Vite
+- [Auralith UI](https://www.npmjs.com/package/auralith-ui)
+- Supabase (contact form, optional) with FormSubmit fallback
+
+Requirements: Node.js 22 (the version used in CI) and npm or pnpm.
 
 ## Quickstart
 
